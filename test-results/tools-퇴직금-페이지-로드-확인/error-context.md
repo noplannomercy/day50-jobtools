@@ -1,0 +1,57 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e3]:
+      - link "JobTools" [ref=e4] [cursor=pointer]:
+        - /url: /
+      - button "테마 전환" [ref=e5]:
+        - img
+  - main [ref=e6]:
+    - generic [ref=e7]:
+      - navigation [ref=e8]:
+        - link "홈" [ref=e9] [cursor=pointer]:
+          - /url: /
+        - img [ref=e10]
+        - generic [ref=e12]: 퇴직금계산기
+      - generic [ref=e14]:
+        - generic [ref=e16]: 퇴직 정보 입력
+        - generic [ref=e17]:
+          - generic [ref=e18]:
+            - generic [ref=e19]:
+              - generic [ref=e20]: 입사일
+              - textbox "입사일" [ref=e21]
+            - generic [ref=e22]:
+              - generic [ref=e23]: 퇴사일
+              - textbox "퇴사일" [ref=e24]
+          - generic [ref=e25]:
+            - generic [ref=e26]: 퇴직 전 3개월 평균임금 (월, 원)
+            - textbox "퇴직 전 3개월 평균임금 (월, 원)" [ref=e27]:
+              - /placeholder: "예: 3500000"
+          - generic [ref=e29]:
+            - generic [ref=e30]: 중간정산 이력 (선택)
+            - button "추가" [ref=e31]:
+              - img
+              - text: 추가
+          - button "계산하기" [ref=e32]
+      - generic [ref=e33]:
+        - button "복사" [disabled]:
+          - img
+          - text: 복사
+        - button "공유" [disabled]:
+          - img
+          - text: 공유
+        - button "이력" [ref=e34]:
+          - img
+          - text: 이력
+      - generic [ref=e35]:
+        - generic [ref=e36]:
+          - heading "계산 이력" [level=2] [ref=e37]
+          - button [ref=e38]:
+            - img
+        - paragraph [ref=e40]: 이력이 없습니다
+  - button "Open Next.js Dev Tools" [ref=e46] [cursor=pointer]:
+    - img [ref=e47]
+  - alert [ref=e50]
+```

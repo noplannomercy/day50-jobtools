@@ -1,0 +1,152 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e3]:
+      - link "JobTools" [ref=e4] [cursor=pointer]:
+        - /url: /
+      - button "테마 전환" [ref=e5]:
+        - img
+  - main [ref=e6]:
+    - generic [ref=e7]:
+      - navigation [ref=e8]:
+        - link "홈" [ref=e9] [cursor=pointer]:
+          - /url: /
+        - img [ref=e10]
+        - generic [ref=e12]: 어학점수 변환기
+      - generic [ref=e14]:
+        - generic [ref=e15]:
+          - img [ref=e17]
+          - generic [ref=e21]:
+            - heading "어학점수 변환기" [level=1] [ref=e22]
+            - paragraph [ref=e23]: TOEIC, TOEFL, IELTS, TEPS 점수 상호 변환 및 기업 커트라인 비교
+        - generic [ref=e26]:
+          - generic [ref=e27]:
+            - text: 시험 종류
+            - combobox [ref=e28]:
+              - generic: TOEIC
+              - img [ref=e29]
+          - generic [ref=e31]:
+            - generic [ref=e32]:
+              - text: 점수
+              - generic [ref=e33]: (10~990)
+            - spinbutton [ref=e34]: "900"
+          - generic [ref=e35]:
+            - button "변환" [active] [ref=e36]:
+              - img
+              - text: 변환
+            - button "초기화" [ref=e37]
+        - generic [ref=e38]:
+          - generic [ref=e39]:
+            - heading "환산 결과" [level=2] [ref=e40]
+            - generic [ref=e41]: 상
+          - generic [ref=e42]:
+            - generic [ref=e44]:
+              - paragraph [ref=e45]: TOEIC(입력)
+              - paragraph [ref=e46]: "900"
+            - generic [ref=e48]:
+              - paragraph [ref=e49]: TOEFL iBT
+              - paragraph [ref=e50]: "101"
+            - generic [ref=e52]:
+              - paragraph [ref=e53]: IELTS
+              - paragraph [ref=e54]: "7.5"
+            - generic [ref=e56]:
+              - paragraph [ref=e57]: TEPS
+              - paragraph [ref=e58]: "486"
+          - generic [ref=e59]:
+            - generic [ref=e61]: 기업 커트라인 비교
+            - table [ref=e64]:
+              - rowgroup [ref=e65]:
+                - row "기업 TOEIC TOEFL IELTS TEPS 충족" [ref=e66]:
+                  - columnheader "기업" [ref=e67]
+                  - columnheader "TOEIC" [ref=e68]
+                  - columnheader "TOEFL" [ref=e69]
+                  - columnheader "IELTS" [ref=e70]
+                  - columnheader "TEPS" [ref=e71]
+                  - columnheader "충족" [ref=e72]
+              - rowgroup [ref=e73]:
+                - row "삼성전자 800 86 6.5 410" [ref=e74]:
+                  - cell "삼성전자" [ref=e75]
+                  - cell "800" [ref=e76]
+                  - cell "86" [ref=e77]
+                  - cell "6.5" [ref=e78]
+                  - cell "410" [ref=e79]
+                  - cell [ref=e80]:
+                    - img [ref=e81]
+                - row "현대자동차 800 86 6.5 410" [ref=e84]:
+                  - cell "현대자동차" [ref=e85]
+                  - cell "800" [ref=e86]
+                  - cell "86" [ref=e87]
+                  - cell "6.5" [ref=e88]
+                  - cell "410" [ref=e89]
+                  - cell [ref=e90]:
+                    - img [ref=e91]
+                - row "SK하이닉스 800 86 6.5 410" [ref=e94]:
+                  - cell "SK하이닉스" [ref=e95]
+                  - cell "800" [ref=e96]
+                  - cell "86" [ref=e97]
+                  - cell "6.5" [ref=e98]
+                  - cell "410" [ref=e99]
+                  - cell [ref=e100]:
+                    - img [ref=e101]
+                - row "LG전자 770 80 6 375" [ref=e104]:
+                  - cell "LG전자" [ref=e105]
+                  - cell "770" [ref=e106]
+                  - cell "80" [ref=e107]
+                  - cell "6" [ref=e108]
+                  - cell "375" [ref=e109]
+                  - cell [ref=e110]:
+                    - img [ref=e111]
+                - row "포스코 750 78 6 370" [ref=e114]:
+                  - cell "포스코" [ref=e115]
+                  - cell "750" [ref=e116]
+                  - cell "78" [ref=e117]
+                  - cell "6" [ref=e118]
+                  - cell "370" [ref=e119]
+                  - cell [ref=e120]:
+                    - img [ref=e121]
+                - row "CJ그룹 750 78 6 370" [ref=e124]:
+                  - cell "CJ그룹" [ref=e125]
+                  - cell "750" [ref=e126]
+                  - cell "78" [ref=e127]
+                  - cell "6" [ref=e128]
+                  - cell "370" [ref=e129]
+                  - cell [ref=e130]:
+                    - img [ref=e131]
+                - row "한국전력 (공기업) 700 68 5.5 327" [ref=e134]:
+                  - cell "한국전력 (공기업)" [ref=e135]
+                  - cell "700" [ref=e136]
+                  - cell "68" [ref=e137]
+                  - cell "5.5" [ref=e138]
+                  - cell "327" [ref=e139]
+                  - cell [ref=e140]:
+                    - img [ref=e141]
+                - row "국민건강보험공단 700 68 5.5 327" [ref=e144]:
+                  - cell "국민건강보험공단" [ref=e145]
+                  - cell "700" [ref=e146]
+                  - cell "68" [ref=e147]
+                  - cell "5.5" [ref=e148]
+                  - cell "327" [ref=e149]
+                  - cell [ref=e150]:
+                    - img [ref=e151]
+      - generic [ref=e154]:
+        - button "복사" [ref=e155]:
+          - img
+          - text: 복사
+        - button "공유" [ref=e156]:
+          - img
+          - text: 공유
+        - button "이력" [ref=e157]:
+          - img
+          - text: 이력
+      - generic [ref=e158]:
+        - generic [ref=e159]:
+          - heading "계산 이력" [level=2] [ref=e160]
+          - button [ref=e161]:
+            - img
+        - paragraph [ref=e163]: 이력이 없습니다
+  - button "Open Next.js Dev Tools" [ref=e169] [cursor=pointer]:
+    - img [ref=e170]
+  - alert [ref=e173]
+```

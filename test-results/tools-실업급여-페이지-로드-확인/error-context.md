@@ -1,0 +1,57 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e3]:
+      - link "JobTools" [ref=e4] [cursor=pointer]:
+        - /url: /
+      - button "테마 전환" [ref=e5]:
+        - img
+  - main [ref=e6]:
+    - generic [ref=e7]:
+      - navigation [ref=e8]:
+        - link "홈" [ref=e9] [cursor=pointer]:
+          - /url: /
+        - img [ref=e10]
+        - generic [ref=e12]: 실업급여계산기
+      - generic [ref=e14]:
+        - generic [ref=e16]: 실업급여 정보 입력
+        - generic [ref=e17]:
+          - generic [ref=e18]:
+            - generic [ref=e19]:
+              - generic [ref=e20]: 만 나이
+              - spinbutton "만 나이" [ref=e21]
+            - generic [ref=e22]:
+              - generic [ref=e23]: 고용보험 가입기간 (개월)
+              - spinbutton "고용보험 가입기간 (개월)" [ref=e24]
+          - generic [ref=e25]:
+            - generic [ref=e26]: 퇴직 사유
+            - combobox [ref=e27]:
+              - generic: 퇴직 사유를 선택하세요
+              - img [ref=e28]
+          - generic [ref=e30]:
+            - generic [ref=e31]: 퇴직 전 3개월 평균임금 (월, 원)
+            - textbox "퇴직 전 3개월 평균임금 (월, 원)" [ref=e32]:
+              - /placeholder: "예: 3000000"
+          - button "계산하기" [ref=e33]
+      - generic [ref=e34]:
+        - button "복사" [disabled]:
+          - img
+          - text: 복사
+        - button "공유" [disabled]:
+          - img
+          - text: 공유
+        - button "이력" [ref=e35]:
+          - img
+          - text: 이력
+      - generic [ref=e36]:
+        - generic [ref=e37]:
+          - heading "계산 이력" [level=2] [ref=e38]
+          - button [ref=e39]:
+            - img
+        - paragraph [ref=e41]: 이력이 없습니다
+  - button "Open Next.js Dev Tools" [ref=e47] [cursor=pointer]:
+    - img [ref=e48]
+  - alert [ref=e51]
+```

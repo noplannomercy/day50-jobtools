@@ -1,0 +1,51 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e3]:
+      - link "JobTools" [ref=e4] [cursor=pointer]:
+        - /url: /
+      - button "테마 전환" [ref=e5]:
+        - img
+  - main [ref=e6]:
+    - generic [ref=e7]:
+      - navigation [ref=e8]:
+        - link "홈" [ref=e9] [cursor=pointer]:
+          - /url: /
+        - img [ref=e10]
+        - generic [ref=e12]: 연차/근속연수 계산기
+      - generic [ref=e14]:
+        - generic [ref=e16]: 근무 정보 입력
+        - generic [ref=e17]:
+          - generic [ref=e18]:
+            - generic [ref=e19]: 입사일
+            - textbox "입사일" [ref=e20]
+          - generic [ref=e21]:
+            - generic [ref=e22]: 사용한 연차 (일)
+            - spinbutton "사용한 연차 (일)" [ref=e23]: "0"
+          - generic [ref=e24]:
+            - generic [ref=e25]: 통상일급 (원, 선택)
+            - textbox "통상일급 (원, 선택)" [ref=e26]:
+              - /placeholder: 연차수당 계산 시 입력
+          - button "계산하기" [ref=e27]
+      - generic [ref=e28]:
+        - button "복사" [disabled]:
+          - img
+          - text: 복사
+        - button "공유" [disabled]:
+          - img
+          - text: 공유
+        - button "이력" [ref=e29]:
+          - img
+          - text: 이력
+      - generic [ref=e30]:
+        - generic [ref=e31]:
+          - heading "계산 이력" [level=2] [ref=e32]
+          - button [ref=e33]:
+            - img
+        - paragraph [ref=e35]: 이력이 없습니다
+  - button "Open Next.js Dev Tools" [ref=e41] [cursor=pointer]:
+    - img [ref=e42]
+  - alert [ref=e45]
+```

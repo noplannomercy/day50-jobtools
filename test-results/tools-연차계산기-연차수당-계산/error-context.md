@@ -1,0 +1,95 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e3]:
+      - link "JobTools" [ref=e4] [cursor=pointer]:
+        - /url: /
+      - button "테마 전환" [ref=e5]:
+        - img
+  - main [ref=e6]:
+    - generic [ref=e7]:
+      - navigation [ref=e8]:
+        - link "홈" [ref=e9] [cursor=pointer]:
+          - /url: /
+        - img [ref=e10]
+        - generic [ref=e12]: 연차/근속연수 계산기
+      - generic [ref=e13]:
+        - generic [ref=e14]:
+          - generic [ref=e16]: 근무 정보 입력
+          - generic [ref=e17]:
+            - generic [ref=e18]:
+              - generic [ref=e19]: 입사일
+              - textbox "입사일" [ref=e20]: 2023-03-01
+            - generic [ref=e21]:
+              - generic [ref=e22]: 사용한 연차 (일)
+              - spinbutton "사용한 연차 (일)" [ref=e23]: "0"
+            - generic [ref=e24]:
+              - generic [ref=e25]: 통상일급 (원, 선택)
+              - textbox "통상일급 (원, 선택)" [ref=e26]:
+                - /placeholder: 연차수당 계산 시 입력
+                - text: "100000"
+              - paragraph [ref=e27]: 100,000원
+            - button "계산하기" [active] [ref=e28]
+        - generic [ref=e29]:
+          - generic [ref=e30]:
+            - generic [ref=e32]: 근속기간
+            - generic [ref=e34]:
+              - generic [ref=e35]:
+                - paragraph [ref=e36]: 년
+                - paragraph [ref=e37]: 2년
+              - generic [ref=e38]:
+                - paragraph [ref=e39]: 월
+                - paragraph [ref=e40]: 11개월
+              - generic [ref=e41]:
+                - paragraph [ref=e42]: 일
+                - paragraph [ref=e43]: 17일
+              - generic [ref=e44]:
+                - paragraph [ref=e45]: 총 일수
+                - paragraph [ref=e46]: 1,085일
+          - generic [ref=e47]:
+            - generic [ref=e49]: 연차 정보
+            - generic [ref=e51]:
+              - generic [ref=e52]:
+                - generic [ref=e53]:
+                  - paragraph [ref=e54]: 법정 연차
+                  - paragraph [ref=e55]: 15일
+                - generic [ref=e56]:
+                  - paragraph [ref=e57]: 사용 연차
+                  - paragraph [ref=e58]: 0일
+                - generic [ref=e59]:
+                  - paragraph [ref=e60]: 잔여 연차
+                  - paragraph [ref=e61]: 15일
+              - generic [ref=e62]:
+                - generic [ref=e63]:
+                  - generic [ref=e64]: 연차수당 (미사용분)
+                  - generic [ref=e65]: 1,500,000원
+                - paragraph [ref=e66]: 통상일급 x 잔여 연차 15일
+          - generic [ref=e67]:
+            - generic [ref=e69]: 연차 산정 기준
+            - generic [ref=e71]:
+              - paragraph [ref=e72]: "1년 미만: 1개월 개근 시 1일 (최대 11일)"
+              - paragraph [ref=e73]: "1년 ~ 3년 미만: 15일"
+              - paragraph [ref=e74]: "3년 이상: 15일 + 매 2년마다 1일 추가 (최대 25일)"
+          - paragraph [ref=e75]: "* 근로기준법 제60조에 따른 계산이며, 회사 내규에 따라 실제 연차와 다를 수 있습니다."
+      - generic [ref=e76]:
+        - button "복사" [ref=e77]:
+          - img
+          - text: 복사
+        - button "공유" [ref=e78]:
+          - img
+          - text: 공유
+        - button "이력" [ref=e79]:
+          - img
+          - text: 이력
+      - generic [ref=e80]:
+        - generic [ref=e81]:
+          - heading "계산 이력" [level=2] [ref=e82]
+          - button [ref=e83]:
+            - img
+        - paragraph [ref=e85]: 이력이 없습니다
+  - button "Open Next.js Dev Tools" [ref=e91] [cursor=pointer]:
+    - img [ref=e92]
+  - alert [ref=e95]
+```

@@ -1,0 +1,69 @@
+# Page snapshot
+
+```yaml
+- generic:
+  - banner:
+    - generic:
+      - link:
+        - /url: /
+        - text: JobTools
+      - button:
+        - img
+  - main:
+    - generic:
+      - navigation:
+        - link:
+          - /url: /
+          - text: 홈
+        - img
+        - generic: 실업급여계산기
+      - generic:
+        - generic:
+          - generic:
+            - generic: 실업급여 정보 입력
+          - generic:
+            - generic:
+              - generic:
+                - generic: 만 나이
+                - spinbutton: "30"
+              - generic:
+                - generic: 고용보험 가입기간 (개월)
+                - spinbutton: "6"
+            - generic:
+              - generic: 퇴직 사유
+              - combobox [expanded]:
+                - generic: 퇴직 사유를 선택하세요
+                - img
+            - generic:
+              - generic: 퇴직 전 3개월 평균임금 (월, 원)
+              - textbox:
+                - /placeholder: "예: 3000000"
+            - button: 계산하기
+      - generic:
+        - button [disabled]:
+          - img
+          - text: 복사
+        - button [disabled]:
+          - img
+          - text: 공유
+        - button:
+          - img
+          - text: 이력
+      - generic:
+        - generic:
+          - heading [level=2]: 계산 이력
+          - button:
+            - img
+        - generic:
+          - paragraph: 이력이 없습니다
+  - button "Open Next.js Dev Tools" [ref=e6] [cursor=pointer]:
+    - img [ref=e7]
+  - alert
+  - listbox [ref=e10]:
+    - option "비자발적 퇴직 (해고/계약만료 등)" [active] [ref=e11]:
+      - generic [ref=e13]: 비자발적 퇴직 (해고/계약만료 등)
+    - option "권고사직" [ref=e14]:
+      - generic [ref=e16]: 권고사직
+    - option "자발적 퇴직 (자진퇴사)" [ref=e17]:
+      - generic [ref=e19]: 자발적 퇴직 (자진퇴사)
+```

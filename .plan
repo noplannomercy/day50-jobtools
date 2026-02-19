@@ -1,0 +1,33 @@
+# T11 Plan: shadcn/ui 컴포넌트 추가
+
+## 현재 상태
+- components.json 존재 (new-york 스타일, neutral base color)
+- 필요 패키지 모두 설치 완료 (class-variance-authority, clsx, tailwind-merge, lucide-react, next-themes)
+- components/ui/ 디렉토리에 아직 컴포넌트 없음
+- lib/utils.ts 존재 (cn 유틸)
+
+## 실행 계획
+shadcn CLI로 다음 10개 컴포넌트를 일괄 추가:
+```bash
+cd C:\workspace\prj20060203\day50-jobtools
+npx shadcn@latest add card button input badge tabs dialog switch select separator tooltip
+```
+
+## 생성될 파일 (components/ui/)
+1. card.tsx
+2. button.tsx
+3. input.tsx
+4. badge.tsx
+5. tabs.tsx
+6. dialog.tsx
+7. switch.tsx
+8. select.tsx
+9. separator.tsx
+10. tooltip.tsx
+
+## 검증
+- 모든 10개 파일이 components/ui/에 생성되었는지 확인
+- 추가 의존성이 필요한 경우 자동 설치됨 (@radix-ui/* 등)
+
+## 파일 소유권
+- components/ui/* 는 ux-designer 소유 (shadcn이 생성하는 파일)

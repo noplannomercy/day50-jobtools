@@ -1,0 +1,70 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e3]:
+      - link "JobTools" [ref=e4] [cursor=pointer]:
+        - /url: /
+      - button "테마 전환" [ref=e5]:
+        - img
+  - main [ref=e6]:
+    - generic [ref=e7]:
+      - navigation [ref=e8]:
+        - link "홈" [ref=e9] [cursor=pointer]:
+          - /url: /
+        - img [ref=e10]
+        - generic [ref=e12]: 글자수 세기
+      - generic [ref=e14]:
+        - generic [ref=e15]:
+          - img [ref=e17]
+          - generic [ref=e20]:
+            - heading "글자수 세기" [level=1] [ref=e21]
+            - paragraph [ref=e22]: 실시간 글자수, 바이트수, 단어수 카운트 및 자소서 글자수 제한 체크
+        - generic [ref=e23]:
+          - generic [ref=e24]: "글자수 제한:"
+          - button "500자" [ref=e25]
+          - button "1,000자" [ref=e26]
+          - button "직접입력" [ref=e27]
+        - textbox "텍스트를 입력하거나 붙여넣으세요..." [ref=e28]: 이력 저장 테스트
+        - generic [ref=e29]:
+          - generic [ref=e31]:
+            - paragraph [ref=e32]: 글자수 (공백 포함)
+            - paragraph [ref=e33]: 9자
+          - generic [ref=e35]:
+            - paragraph [ref=e36]: 글자수 (공백 제외)
+            - paragraph [ref=e37]: 7자
+          - generic [ref=e39]:
+            - paragraph [ref=e40]: 바이트수
+            - paragraph [ref=e41]: 16B
+          - generic [ref=e43]:
+            - paragraph [ref=e44]: 단어수
+            - paragraph [ref=e45]: 3개
+          - generic [ref=e47]:
+            - paragraph [ref=e48]: 문단수
+            - paragraph [ref=e49]: 1개
+        - generic [ref=e50]:
+          - button "이력 저장" [active] [ref=e51]
+          - button "초기화" [ref=e52]:
+            - img
+            - text: 초기화
+      - generic [ref=e53]:
+        - button "복사" [ref=e54]:
+          - img
+          - text: 복사
+        - button "공유" [ref=e55]:
+          - img
+          - text: 공유
+        - button "이력" [ref=e56]:
+          - img
+          - text: 이력
+      - generic [ref=e57]:
+        - generic [ref=e58]:
+          - heading "계산 이력" [level=2] [ref=e59]
+          - button [ref=e60]:
+            - img
+        - paragraph [ref=e62]: 이력이 없습니다
+  - button "Open Next.js Dev Tools" [ref=e68] [cursor=pointer]:
+    - img [ref=e69]
+  - alert [ref=e72]
+```

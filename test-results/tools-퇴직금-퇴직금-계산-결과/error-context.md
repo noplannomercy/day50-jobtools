@@ -1,0 +1,99 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e3]:
+      - link "JobTools" [ref=e4] [cursor=pointer]:
+        - /url: /
+      - button "테마 전환" [ref=e5]:
+        - img
+  - main [ref=e6]:
+    - generic [ref=e7]:
+      - navigation [ref=e8]:
+        - link "홈" [ref=e9] [cursor=pointer]:
+          - /url: /
+        - img [ref=e10]
+        - generic [ref=e12]: 퇴직금계산기
+      - generic [ref=e13]:
+        - generic [ref=e14]:
+          - generic [ref=e16]: 퇴직 정보 입력
+          - generic [ref=e17]:
+            - generic [ref=e18]:
+              - generic [ref=e19]:
+                - generic [ref=e20]: 입사일
+                - textbox "입사일" [ref=e21]: 2020-01-01
+              - generic [ref=e22]:
+                - generic [ref=e23]: 퇴사일
+                - textbox "퇴사일" [ref=e24]: 2025-01-01
+            - generic [ref=e25]:
+              - generic [ref=e26]: 퇴직 전 3개월 평균임금 (월, 원)
+              - textbox "퇴직 전 3개월 평균임금 (월, 원)" [ref=e27]:
+                - /placeholder: "예: 3500000"
+                - text: "3500000"
+              - paragraph [ref=e28]: 3,500,000원
+            - generic [ref=e30]:
+              - generic [ref=e31]: 중간정산 이력 (선택)
+              - button "추가" [ref=e32]:
+                - img
+                - text: 추가
+            - button "계산하기" [active] [ref=e33]
+        - generic [ref=e34]:
+          - generic [ref=e35]:
+            - generic [ref=e37]: 실수령 퇴직금
+            - generic [ref=e38]:
+              - generic [ref=e39]:
+                - paragraph [ref=e40]: 실수령 퇴직금
+                - paragraph [ref=e41]: 5,839,726원
+              - generic [ref=e42]:
+                - generic [ref=e43]:
+                  - paragraph [ref=e44]: 재직기간
+                  - paragraph [ref=e45]: 5년 0개월 0일
+                  - paragraph [ref=e46]: 1827일
+                - generic [ref=e47]:
+                  - paragraph [ref=e48]: 퇴직금 (세전)
+                  - paragraph [ref=e49]: 5,839,726원
+          - generic [ref=e50]:
+            - generic [ref=e52]: 세금 내역
+            - generic [ref=e54]:
+              - generic [ref=e55]:
+                - generic [ref=e56]: 3개월 평균임금
+                - generic [ref=e57]: 3,500,000원
+              - generic [ref=e58]:
+                - generic [ref=e59]: 퇴직금 (세전)
+                - generic [ref=e60]: 5,839,726원
+              - generic [ref=e61]:
+                - paragraph [ref=e62]: 공제 내역
+                - generic [ref=e63]:
+                  - generic [ref=e64]: 퇴직소득세
+                  - generic [ref=e65]: 0원
+                - generic [ref=e66]:
+                  - generic [ref=e67]: 지방소득세 (퇴직소득세 x 10%)
+                  - generic [ref=e68]: 0원
+              - generic [ref=e69]:
+                - generic [ref=e70]: 총 공제액
+                - generic [ref=e71]: 0원
+              - generic [ref=e72]:
+                - generic [ref=e73]: 실수령 퇴직금
+                - generic [ref=e74]: 5,839,726원
+          - paragraph [ref=e75]: "* 2025년 기준 퇴직소득세율 적용. 실제 수령액과 차이가 있을 수 있습니다."
+      - generic [ref=e76]:
+        - button "복사" [ref=e77]:
+          - img
+          - text: 복사
+        - button "공유" [ref=e78]:
+          - img
+          - text: 공유
+        - button "이력" [ref=e79]:
+          - img
+          - text: 이력
+      - generic [ref=e80]:
+        - generic [ref=e81]:
+          - heading "계산 이력" [level=2] [ref=e82]
+          - button [ref=e83]:
+            - img
+        - paragraph [ref=e85]: 이력이 없습니다
+  - button "Open Next.js Dev Tools" [ref=e91] [cursor=pointer]:
+    - img [ref=e92]
+  - alert [ref=e95]
+```

@@ -1,0 +1,48 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e3]:
+      - link "JobTools" [ref=e4] [cursor=pointer]:
+        - /url: /
+      - button "테마 전환" [ref=e5]:
+        - img
+  - main [ref=e6]:
+    - generic [ref=e7]:
+      - navigation [ref=e8]:
+        - link "홈" [ref=e9] [cursor=pointer]:
+          - /url: /
+        - img [ref=e10]
+        - generic [ref=e12]: 연봉계산기
+      - generic [ref=e14]:
+        - generic [ref=e16]: 연봉 정보 입력
+        - generic [ref=e17]:
+          - generic [ref=e18]:
+            - generic [ref=e19]: 연봉 (원)
+            - textbox "연봉 (원)" [ref=e20]:
+              - /placeholder: "예: 40000000"
+          - generic [ref=e21]:
+            - generic [ref=e22]: 부양가족 수 (본인 제외)
+            - spinbutton "부양가족 수 (본인 제외)" [ref=e23]: "0"
+          - button "계산하기" [ref=e24]
+      - generic [ref=e25]:
+        - button "복사" [disabled]:
+          - img
+          - text: 복사
+        - button "공유" [disabled]:
+          - img
+          - text: 공유
+        - button "이력" [ref=e26]:
+          - img
+          - text: 이력
+      - generic [ref=e27]:
+        - generic [ref=e28]:
+          - heading "계산 이력" [level=2] [ref=e29]
+          - button [ref=e30]:
+            - img
+        - paragraph [ref=e32]: 이력이 없습니다
+  - button "Open Next.js Dev Tools" [ref=e38] [cursor=pointer]:
+    - img [ref=e39]
+  - alert [ref=e42]
+```

@@ -1,0 +1,130 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e3]:
+      - link "JobTools" [ref=e4] [cursor=pointer]:
+        - /url: /
+      - button "테마 전환" [ref=e5]:
+        - img
+  - main [ref=e6]:
+    - generic [ref=e7]:
+      - navigation [ref=e8]:
+        - link "홈" [ref=e9] [cursor=pointer]:
+          - /url: /
+        - img [ref=e10]
+        - generic [ref=e12]: 연봉계산기
+      - generic [ref=e13]:
+        - generic [ref=e14]:
+          - generic [ref=e16]: 연봉 정보 입력
+          - generic [ref=e17]:
+            - generic [ref=e18]:
+              - generic [ref=e19]: 연봉 (원)
+              - textbox "연봉 (원)" [ref=e20]:
+                - /placeholder: "예: 40000000"
+                - text: "40000000"
+              - paragraph [ref=e21]: 40,000,000원
+            - generic [ref=e22]:
+              - generic [ref=e23]: 부양가족 수 (본인 제외)
+              - spinbutton "부양가족 수 (본인 제외)" [ref=e24]: "0"
+            - button "계산하기" [active] [ref=e25]
+        - generic [ref=e26]:
+          - generic [ref=e27]:
+            - generic [ref=e29]: 실수령액
+            - generic [ref=e31]:
+              - generic [ref=e32]:
+                - paragraph [ref=e33]: 월 실수령액
+                - paragraph [ref=e34]: 2,882,065원
+              - generic [ref=e35]:
+                - paragraph [ref=e36]: 연 실수령액
+                - paragraph [ref=e37]: 34,584,780원
+          - generic [ref=e38]:
+            - generic [ref=e40]: 공제 내역
+            - generic [ref=e42]:
+              - generic [ref=e43]:
+                - generic [ref=e44]: 월 세전 급여
+                - generic [ref=e45]: 3,333,333원
+              - generic [ref=e46]:
+                - paragraph [ref=e47]: 4대보험
+                - generic [ref=e48]:
+                  - generic [ref=e49]: 국민연금 (4.5%)
+                  - generic [ref=e50]: 150,000원
+                - generic [ref=e51]:
+                  - generic [ref=e52]: 건강보험 (3.545%)
+                  - generic [ref=e53]: 118,167원
+                - generic [ref=e54]:
+                  - generic [ref=e55]: 장기요양 (건강보험 x 12.95%)
+                  - generic [ref=e56]: 15,303원
+                - generic [ref=e57]:
+                  - generic [ref=e58]: 고용보험 (0.9%)
+                  - generic [ref=e59]: 30,000원
+              - generic [ref=e60]:
+                - paragraph [ref=e61]: 세금
+                - generic [ref=e62]:
+                  - generic [ref=e63]: 소득세
+                  - generic [ref=e64]: 125,271원
+                - generic [ref=e65]:
+                  - generic [ref=e66]: 지방소득세 (소득세 x 10%)
+                  - generic [ref=e67]: 12,527원
+              - generic [ref=e68]:
+                - generic [ref=e69]: 총 공제액
+                - generic [ref=e70]: 451,268원
+          - generic [ref=e71]:
+            - generic [ref=e73]: 연봉 구간 비교
+            - table [ref=e76]:
+              - rowgroup [ref=e77]:
+                - row "연봉 월 세전 공제액 월 실수령" [ref=e78]:
+                  - columnheader "연봉" [ref=e79]
+                  - columnheader "월 세전" [ref=e80]
+                  - columnheader "공제액" [ref=e81]
+                  - columnheader "월 실수령" [ref=e82]
+              - rowgroup [ref=e83]:
+                - row "30,000,000원 2,500,000원 271,441원 2,228,559원" [ref=e84]:
+                  - cell "30,000,000원" [ref=e85]
+                  - cell "2,500,000원" [ref=e86]
+                  - cell "271,441원" [ref=e87]
+                  - cell "2,228,559원" [ref=e88]
+                - row "35,000,000원 2,916,667원 355,827원 2,560,840원" [ref=e89]:
+                  - cell "35,000,000원" [ref=e90]
+                  - cell "2,916,667원" [ref=e91]
+                  - cell "355,827원" [ref=e92]
+                  - cell "2,560,840원" [ref=e93]
+                - row "40,000,000원 현재 3,333,333원 451,268원 2,882,065원" [ref=e94]:
+                  - cell "40,000,000원 현재" [ref=e95]:
+                    - text: 40,000,000원
+                    - generic [ref=e96]: 현재
+                  - cell "3,333,333원" [ref=e97]
+                  - cell "451,268원" [ref=e98]
+                  - cell "2,882,065원" [ref=e99]
+                - row "45,000,000원 3,750,000원 545,242원 3,204,758원" [ref=e100]:
+                  - cell "45,000,000원" [ref=e101]
+                  - cell "3,750,000원" [ref=e102]
+                  - cell "545,242원" [ref=e103]
+                  - cell "3,204,758원" [ref=e104]
+                - row "50,000,000원 4,166,667원 643,891원 3,522,776원" [ref=e105]:
+                  - cell "50,000,000원" [ref=e106]
+                  - cell "4,166,667원" [ref=e107]
+                  - cell "643,891원" [ref=e108]
+                  - cell "3,522,776원" [ref=e109]
+          - paragraph [ref=e110]: "* 2025년 기준 4대보험 요율 및 간이세액표 기반 계산입니다. 실제 수령액과 차이가 있을 수 있습니다."
+      - generic [ref=e111]:
+        - button "복사" [ref=e112]:
+          - img
+          - text: 복사
+        - button "공유" [ref=e113]:
+          - img
+          - text: 공유
+        - button "이력" [ref=e114]:
+          - img
+          - text: 이력
+      - generic [ref=e115]:
+        - generic [ref=e116]:
+          - heading "계산 이력" [level=2] [ref=e117]
+          - button [ref=e118]:
+            - img
+        - paragraph [ref=e120]: 이력이 없습니다
+  - button "Open Next.js Dev Tools" [ref=e126] [cursor=pointer]:
+    - img [ref=e127]
+  - alert [ref=e130]
+```
